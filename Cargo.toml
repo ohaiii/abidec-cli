@@ -1,0 +1,17 @@
+[package]
+name = "abidec-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Yuki Lee"]
+license = "MIT"
+description = "Decode static Ethereum ABI return data into typed values."
+
+[lib]
+name = "abi_decoder"
+path = "src/lib.rs"
+
+[[bin]]
+name = "abidec"
+path = "src/main.rs"
+
+[dependencies]
